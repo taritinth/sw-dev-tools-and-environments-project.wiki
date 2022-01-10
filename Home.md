@@ -2,9 +2,9 @@
 <h1 align="center">Software Development Tools and Environments Project</h1>
 <h3 align="center">ชื่อบลาๆๆๆๆๆๆๆๆๆๆ</h3>
 <p align="left"> 
-#Members
+## Members
 
-##รายชื่อสมาชิก
+###  รายชื่อสมาชิก
 - นางสาวกุลสตรี	        ดุลย์  	    รหัสนักศึกษา   62070018
 - นายชัยวัฒน์      	รุ่งเรือง       รหัสนักศึกษา   62070076
 - นายธฤต         	ขานโบ       รหัสนักศึกษา   62070102
