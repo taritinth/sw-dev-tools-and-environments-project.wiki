@@ -1,4 +1,3 @@
-Welcome to the sw-dev-tools-and-environments-project wiki!
 [![MasterHead](https://miro.medium.com/max/2000/1*2mGI64w7ggN1uIMmMCL9bg.gif)]
 <h1 align="center">Welcome to Software Development Tools and Environments Project</h1>
 <h3 align="center">ชื่อบลาๆๆๆๆๆๆๆๆๆๆ</h3>
