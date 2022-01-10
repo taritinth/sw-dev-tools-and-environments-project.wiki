@@ -2,7 +2,7 @@
 <h1 align="center">Software Development Tools and Environments Project</h1>
 <h3 align="center">ชื่อบลาๆๆๆๆๆๆๆๆๆๆ</h3>
 <p align="left"> <p>
-## Members
+### Member
 
 ###  รายชื่อสมาชิก
 - นางสาวกุลสตรี	        ดุลย์  	    รหัสนักศึกษา   62070018
