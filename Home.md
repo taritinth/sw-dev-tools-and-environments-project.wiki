@@ -4,9 +4,26 @@
 
 ##  **Members**
 
-|<img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/profile/62070018.jpg" width="150px" height="150px">|<img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/profile/62070046.jpg" width="150px" height="150px">|<img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/profile/62070087.jpg" width="150px" height="150px">|<img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/profile/62070124.jpg" width="150px" height="150px">|<img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/profile/62070159.jpg" width="150px" height="150px">|<img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/profile/62070192.jpg" width="150px" height="150px">|
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|[kulasatee](https://github.com/kulasatee)<br>นางสาวกุลสตรี  ดุลย์ <br>62070018|[BeanCyw](https://github.com/BeanCyw)<br>นายชัยวัฒน์  รุ่งเรือง <br>62070046|[taritinth](https://github.com/taritinth)<br>นายธฤต  ขานโบ <br>62070087|[maurelle](https://github.com/maurelle)<br>นางสาวปิยาภรณ์  พูดเพราะ<br>62070124|[angelllegna](https://github.com/angellllegna)<br>นางสาวณัฐริณีย์  เสาวลักษณ์ <br>62070159|[thescenez](https://github.com/thescenez)<br>นางสาวสลิสญา  ติ้มขลิบ <br>62070192|
+
+<table>
+  <tr>
+    <td width="16.66%"><img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/profile/62070018.jpg" width="100%" height="100%"></td>
+    <td width="16.66%"><img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/profile/62070046.jpg" width="100%" height="100%"></td>
+    <td width="16.66%"><img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/profile/62070087.jpg" width="100%" height="100%"></td>
+    <td width="16.66%"><img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/profile/62070124.jpg" width="100%" height="100%"></td>
+    <td width="16.66%"><img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/profile/62070159.jpg" width="100%" height="100%"></td>
+    <td width="16.66%"><img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/profile/62070192.jpg" width="100%" height="100%"></td>
+  </tr>
+<tr>
+<td align="center"><a href="https://github.com/kulasatee">kulasatee</a><br>กุลสตรี ดุลย์ <br>62070018  </td>
+<td align="center"><a href="https://github.com/BeanCyw">BeanCyw</a><br>ชัยวัฒน์ รุ่งเรือง <br>62070046  </td>
+<td align="center"><a href="https://github.com/taritinth">taritinth</a><br>ธฤต ขานโบ <br>62070087  </td>
+<td align="center"><a href="https://github.com/maurelle">maurelle</a><br>ปิยาภรณ์ พูดเพราะ <br>62070124  </td>
+<td align="center"><a href="https://github.com/angellllegna">angellllegna</a><br>ณัฐริณีย์ เสาวลักษณ์ <br>62070159</td>
+<td align="center"><a href="https://github.com/thescenez">thescenez</a><br>สลิสญา ติ้มขลิบ <br>62070192 </td>
+</tr>
+
+</table>
 
 ***
 
