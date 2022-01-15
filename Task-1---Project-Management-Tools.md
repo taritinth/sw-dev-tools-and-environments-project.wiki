@@ -90,7 +90,7 @@
 ***
 
 # ClickUp
-<div align='center'><img src='https://clickup.com/landing/images/brand-assets/logo-dark-transparent.svg' width='500'></img></div>
+<div align='center'><img src='https://www.merchantmaverick.com/wp-content/uploads/2017/07/clickup-logo-transparent.png' width='500'></img></div>
 
 ### What is [ClickUp](https://clickup.com/)?
 > ClickUp  เป็นเครื่องมือสำหรับ Project Management เน้นจัดระบบงาน  แสดงให้เห็นถึงโปรเจคที่เรากำลังทำ  ที่สามารถมอบหมายงานให้สมาชิกแต่ละคนทำงานในจุดของตนเองได้ รวมถึงบอกได้ว่างานที่ทำอยู่ในขั้นตอนไหนและกำหนดวัน เวลาที่ต้องส่ง
@@ -119,4 +119,82 @@
 ***
 
 # Summary
+
+<table>
+  <tr>
+    <th></th>
+    <th>Jira</th>
+    <th>Trello</th>
+    <th>Asana</th>
+    <th>ClickUp</th>
+  </tr>
+  <tr>
+    <td>ความโดดเด่น</td>
+    <td>
+      <ul>
+       <li>มี Scrum Software Tool</li>
+       <li>เหมาะกับงานด้าน Issue Management</li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+       <li>เน้นรูปแบบ Kanban</li>
+       <li>มีความเรียบง่าย</li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+       <li>หน้าตาเป็นมิตรกับผู้ใช้</li>
+       <li>ฟีเจอร์ครอบคลุมพอสมควร</li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+       <li>ยืดหยุ่นสูงและมีฟีเจอร์ครบครัน</li>
+       <li>อัปเดทฟีเจอร์ใหม่อยู่เสมอ</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>ข้อแนะนำ</td>
+    <td>การใช้งานค่อนข้างซับซ้อนและต้องใช้เวลาในการเรียนรู้พอสมควร</td>
+    <td>ข้อจำกัดมากกว่าซอฟต์แวร์อื่น ๆ</td>
+    <td>ขาดฟีเจอร์เสริมด้านการทำงานแบบ Cross-Functional</td>
+    <td>มีลูกเล่นมากมาย จึงต้องเลือกใช้งานให้เหมาะสม</td>
+  </tr>
+  <tr>
+    <td>เหมาะกับใคร</td>
+    <td>องค์กรขนาดใหญ่ที่มีการทำงานแบบ Agile และการทำงานที่ใช้ Issue หรือ Bug-Tracking</td>
+    <td>ทีมขนาดเล็กที่ไม่เน้นการทำงานแบบ Cross-Functional</td>
+    <td>องค์กรขนาดเล็กถึงกลางที่ยังแยกกันทำงานบางส่วนกึ่ง Cross-Functional</td>
+    <td>องค์กรขนาดเล็กถึงกลางและทีมที่มีการทำงานแบบ Cross-Functional</td>
+  </tr>
+  <tr>
+    <td>Free Plan</td>
+    <td><ul>
+                           <li> 10 User </li>
+                           <li> ความจุ 2GB </li>
+                         </ul>
+    </td>
+    <td><ul>
+                           <li> ไม่จำกัดจำนวน User/Cards </li>
+                           <li> 10 Boards </li>
+                           <li> 10 MB per file </li>
+                         </ul>
+    </td>
+    <td><ul>
+                           <li> 15 User </li>
+                           <li> 1000 Tasks </li>
+                         </ul>
+    </td>
+    <td><ul>
+                           <li> ไม่จำกัดจำนวน Seats/Tasks </li>
+                           <li> ความจุ 100MB </li>
+                         </ul>
+    </td>
+  </tr>
+</table>
+
+***
+
 # References
