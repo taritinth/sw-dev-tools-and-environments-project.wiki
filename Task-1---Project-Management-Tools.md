@@ -4,6 +4,7 @@
 * [**Asana**](#asana)
 * [**ClickUp**](#clickup)
 * [**Summary**](#summary)
+* [**Tools ที่เลือกใช้**](#Tools-ที่เลือกใช้)
 * [**References**](#references)
 
 
@@ -197,4 +198,31 @@
 
 ***
 
+# Tools ที่เลือกใช้
+
+### Asana
+
+<div align='center'><img src='https://luna1.co/f9f450.png' width='500'></img></div>
+<br>
+
+> เราเป็นทีมขนาดเล็กที่มุ่งเน้นไปที่การใช้งานที่ง่าย และเป็นมิตรกับผู้ใช้ เพื่อให้สามารถเรียนรู้ได้รวดเร็วและเหมาะสมกับทีม อีกทั้งยังมี features ที่ครอบคลุม จึงเลือกที่จะใช้งาน Asana ในการบริหารและจัดการโปรเจค
+
+***
+
 # References
+
+* [https://project-management.com/the-pros-and-cons-of-using-jira-software/](https://project-management.com/the-pros-and-cons-of-using-jira-software/)
+* [https://www.atlassian.com/software/jira/features](https://www.atlassian.com/software/jira/features)
+* [https://trello.com/th/guide/trello-101](https://trello.com/th/guide/trello-101)
+* [https://comparecamp.com/trello-reviews-pricing-benefits-and-features-analysis/](https://comparecamp.com/trello-reviews-pricing-benefits-and-features-analysis/)
+* [https://thegrowthmaster.com/blog/clickup-work-from-home](https://thegrowthmaster.com/blog/clickup-work-from-home)
+* [https://clickup.com](https://clickup.com)
+* [https://www.affdu.com/th/clickup-vs-notion-which-is-better.html](https://www.affdu.com/th/clickup-vs-notion-which-is-better.html)
+* [https://www.jindatheme.com/blog/3-tools-help-improve-work-from-home/](https://www.jindatheme.com/blog/3-tools-help-improve-work-from-home/)
+* [https://contentshifu.com/tools/asana](https://contentshifu.com/tools/asana)
+* [https://thegrowthmaster.com/blog/review-5-project-management-tools](https://thegrowthmaster.com/blog/review-5-project-management-tools)
+* [https://thegrowthmaster.com/software-review/trello-asana-monday-comparison](https://thegrowthmaster.com/software-review/trello-asana-monday-comparison)
+
+***
+
+[**Back to top**](#Project-Management-Tools)
