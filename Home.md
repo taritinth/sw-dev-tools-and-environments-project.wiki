@@ -7,12 +7,12 @@
 
 <table>
   <tr>
-    <td width="16.66%"><img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/profile/62070018.jpg" width="100%" height="100%"></td>
-    <td width="16.66%"><img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/profile/62070046.jpg" width="100%" height="100%"></td>
-    <td width="16.66%"><img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/profile/62070087.jpg" width="100%" height="100%"></td>
-    <td width="16.66%"><img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/profile/62070124.jpg" width="100%" height="100%"></td>
-    <td width="16.66%"><img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/profile/62070159.jpg" width="100%" height="100%"></td>
-    <td width="16.66%"><img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/profile/62070192.jpg" width="100%" height="100%"></td>
+    <td width="16.66%"><img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/profile/62070018.jpg" width="100%" height="100%"></td>
+    <td width="16.66%"><img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/profile/62070046.jpg" width="100%" height="100%"></td>
+    <td width="16.66%"><img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/profile/62070087.jpg" width="100%" height="100%"></td>
+    <td width="16.66%"><img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/profile/62070124.jpg" width="100%" height="100%"></td>
+    <td width="16.66%"><img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/profile/62070159.jpg" width="100%" height="100%"></td>
+    <td width="16.66%"><img src="https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/profile/62070192.jpg" width="100%" height="100%"></td>
   </tr>
 <tr>
 <td align="center"><a href="https://github.com/kulasatee">kulasatee</a><br>กุลสตรี ดุลย์ <br>62070018  </td>
@@ -20,7 +20,7 @@
 <td align="center"><a href="https://github.com/taritinth">taritinth</a><br>ธฤต ขานโบ <br>62070087  </td>
 <td align="center"><a href="https://github.com/maurelle">maurelle</a><br>ปิยาภรณ์ พูดเพราะ <br>62070124  </td>
 <td align="center"><a href="https://github.com/angellllegna">angellllegna</a><br>ณัฐริณีย์ เสาวลักษณ์ <br>62070159</td>
-<td align="center"><a href="https://github.com/thescenez">thescenez</a><br>สลิสญา ติ้มขลิบ <br>62070192 </td>
+<td align="center"><a href="https://github.com/thescenez">thescenez</a><br>สลิลญา ติ้มขลิบ <br>62070192 </td>
 </tr>
 
 </table>
