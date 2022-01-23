@@ -135,6 +135,27 @@ GET /applications/:userId
 
 ### Acceptance Test
 > [**https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=101130074**](https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=101130074)
+
+
+### Technical
+#### Frontend
+* UI Design
+* Coding - Nuxt.js
+* Testing
+* Deployment - AWS
+
+#### Backend
+* API Design
+```
+GET /announcements/:companyId
+GET /profiles/:companyId
+POST /profiles/:companyId
+POST /announcements
+```
+* Develop
+* Testing
+* Deployment - AWS
+
 ***
 
 # Feature ผู้ว่าจ้าง Hire หรือ Reject การสมัครงาน
