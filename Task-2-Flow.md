@@ -86,6 +86,24 @@ POST /applications
 
 ### Acceptance Test
 > [**https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=482962811**](https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=482962811)
+
+### Technical
+
+#### Frontend
+* UI Design
+* Coding - Nuxt.js
+* Testing
+* Deployment - AWS
+
+#### Backend
+* API Design
+```
+GET /applications/:userId
+```
+* Develop
+* Testing
+* Deployment - AWS
+
 ***
 
 # Feature: ผู้ว่าจ้างประกาศรับสมัครงาน
