@@ -40,6 +40,27 @@
 
 ### Acceptance Test
 > [**https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=0**](https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=0)
+
+### Technical
+
+#### Frontend
+* UI Design
+* Coding - Nuxt.js
+* Testing
+* Deployment - AWS
+
+#### Backend
+* API Design
+```
+GET /profiles/:userId
+POST /profiles/:userId
+POST /search
+POST /applications
+```
+* Develop
+* Testing
+* Deployment - AWS
+
 ***
 
 # Feature ผู้สมัครงานดูประวัติการสมัครงาน
