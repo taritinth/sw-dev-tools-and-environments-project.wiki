@@ -42,6 +42,7 @@
 > [**https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=0**](https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=0)
 
 ### Technical
+<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task2/technical_flow.png' width='50%'></img></div>
 
 #### Frontend
 * UI Design
@@ -88,6 +89,8 @@ POST /applications
 > [**https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=482962811**](https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=482962811)
 
 ### Technical
+
+<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task2/technical_flow.png' width='50%'></img></div>
 
 #### Frontend
 * UI Design
@@ -138,6 +141,8 @@ GET /applications/:userId
 
 
 ### Technical
+<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task2/technical_flow.png' width='50%'></img></div>
+
 #### Frontend
 * UI Design
 * Coding - Nuxt.js
@@ -165,10 +170,27 @@ POST /announcements
 
 
 ### UI Flow
+<div align='center'>
+<table>
+<tr>
+<td><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/home_page.png' width='100%'></img>
+</td>
+<td><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/application_page_company.png' width='100%'></img></td>
+</tr>
+<tr>
+<th>Home Page</th>
+<th>Application Page</img></th>
+</tr>
+</table>
+</div>
+
 
 ### Acceptance Test
+> [**https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=1130105773**](https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=1130105773)
 
 ### Technical
+<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task2/technical_flow.png' width='50%'></img></div>
+
 #### Frontend
 * UI Design
 * Coding - Nuxt.js
