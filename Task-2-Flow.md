@@ -43,6 +43,7 @@
 
 ### Technical
 <div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task2/technical_flow.png' width='50%'></img></div>
+<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task2/database_flow.png' width='50%'></img></div>
 
 #### Frontend
 * UI Design
@@ -94,6 +95,7 @@ POST /applications
 ### Technical
 
 <div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task2/technical_flow.png' width='50%'></img></div>
+<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task2/database_flow.png' width='50%'></img></div>
 
 #### Frontend
 * UI Design
@@ -148,6 +150,7 @@ GET /applications/:userId
 
 ### Technical
 <div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task2/technical_flow.png' width='50%'></img></div>
+<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task2/database_flow.png' width='50%'></img></div>
 
 #### Frontend
 * UI Design
@@ -199,6 +202,7 @@ POST /announcements
 
 ### Technical
 <div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task2/technical_flow.png' width='50%'></img></div>
+<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task2/database_flow.png' width='50%'></img></div>
 
 #### Frontend
 * UI Design
