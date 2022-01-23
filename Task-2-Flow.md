@@ -70,19 +70,39 @@
 <div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/feat3_userflow.png' width='100%'></img></div>
 
 ### UI Flow
+<div align='center'>
+<table>
+<tr>
+<td><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/home_page_company.png' width='100%'></img>
+</td>
+<td><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/profile_page_company.png' width='100%'></img></td>
+</tr>
+<tr>
+<th>Home Page</th>
+<th>Profile Page</img></th>
+</tr>
+<tr>
+<th colspan="2"><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/create_hiring_page_company.png' width='50%'></img>
+</th>
+</tr>
+<tr>
+<th colspan="2">Create Hiring Page</th>
+</tr>
+</table>
+</div>
 
 ### Acceptance Test
-link
+> [**https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=101130074**](https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=101130074)
+***
 
 # Feature ผู้ว่าจ้าง Hire หรือ Reject การสมัครงาน
 
 ### User Flow
 <div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/feat4_userflow.png' width='60%'></img></div>
 
+
 ### UI Flow
 
 ### Acceptance Test
-link
-
 
 # Technical
