@@ -11,9 +11,33 @@
 <div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/feat1_userflow.png' width='100%'></img></div>
 
 ### UI Flow
+<div align='center'>
+<table>
+<tr>
+<td><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/home_page.png' width='100%'></img>
+</td>
+<td><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/profile_page.png' width='100%'></img></td>
+</tr>
+<tr>
+<th>Home Page</th>
+<th>Profile Page</img></th>
+</tr>
+<tr>
+<td><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/search_for_page.png' width='100%'></img>
+</td>
+<td><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/apply_page.png' width='100%'></img></td>
+</tr>
+<tr>
+<th>Search Jobs Page</th>
+<th>Apply Page</img></th>
+</tr>
+</table>
+</div>
+
 
 ### Acceptance Test
-link
+> [**https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=0**](https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=0)
+***
 
 # Feature ผู้สมัครงานดูประวัติการสมัครงาน
 
