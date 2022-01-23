@@ -62,6 +62,9 @@ POST /applications
 * Testing
 * Deployment - AWS
 
+#### Database
+* MongoDB
+
 ***
 
 # Feature ผู้สมัครงานดูประวัติการสมัครงาน
@@ -106,6 +109,9 @@ GET /applications/:userId
 * Develop
 * Testing
 * Deployment - AWS
+
+#### Database
+* MongoDB
 
 ***
 
@@ -161,6 +167,9 @@ POST /announcements
 * Testing
 * Deployment - AWS
 
+#### Database
+* MongoDB
+
 ***
 
 # Feature ผู้ว่าจ้าง Hire หรือ Reject การสมัครงาน
@@ -205,3 +214,9 @@ PUT /applications/:id
 * Develop
 * Testing
 * Deployment - AWS
+
+#### Database
+* MongoDB
+
+***
+[**Back to top**](#Flow-of-Jobjab)
