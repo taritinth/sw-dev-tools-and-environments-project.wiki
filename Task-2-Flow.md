@@ -167,3 +167,19 @@ POST /announcements
 ### UI Flow
 
 ### Acceptance Test
+
+### Technical
+#### Frontend
+* UI Design
+* Coding - Nuxt.js
+* Testing
+* Deployment - AWS
+
+#### Backend
+* API Design
+```
+PUT /applications/:id
+```
+* Develop
+* Testing
+* Deployment - AWS
