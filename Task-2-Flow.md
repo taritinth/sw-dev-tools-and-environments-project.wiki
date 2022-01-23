@@ -45,9 +45,24 @@
 <div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/feat2_userflow.png' width='60%'></img></div>
 
 ### UI Flow
+<div align='center'>
+<table>
+<tr>
+<td><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/home_page.png' width='100%'></img>
+</td>
+<td><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/applied_page.png' width='100%'></img></td>
+</tr>
+<tr>
+<th>Home Page</th>
+<th>Applied Page</img></th>
+</tr>
+</table>
+</div>
+
 
 ### Acceptance Test
-link
+> [**https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=482962811**](https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=482962811)
+***
 
 # Feature: ผู้ว่าจ้างประกาศรับสมัครงาน
 
