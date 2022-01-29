@@ -87,3 +87,34 @@ feat: search from familiar trips
 fix: handle search error
 ```
 
+```
+perf: speed up sql queries
+```
+```
+refactor: separate components
+```
+```
+style: add hours ago for unlockerView
+```
+```
+test: edit test suites
+```
+```
+add: new package.json file
+```
+```
+edit: hide settings menu from aside if user role is not admin
+```
+```
+wiki: upload member’s profile images
+```
+
+# Branching Strategy
+<div align="center"><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task3/branch_strategy.jpg' width='30%'></img></div>
+
+### Git Branch
+> คือ การทำงานบน Git ที่มีการแบ่งพื้นที่ออกเป็นกิ่งก้านสาขา เพื่อเพิ่มความสะดวกและประสิทธิภาพในการทำงาน โดยเราจะแบ่ง branch ดังนี้
+
+`Main Branches` คือ Branch หลักที่เป็นศูนย์กลาง
+* main
+* develop
