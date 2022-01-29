@@ -1,3 +1,9 @@
+# Topics
+
+* [**Commit Message**](#Commit-Message)
+* [**Branching Strategy**](#Branching-Strategy)
+* [**Work Process**](#Work-Process)
+
 # Commit Message
 > การสื่อสารกันระหว่างสมาชิกในทีม การลำดับเหตุการณ์ที่ใช้อธิบายการเปลี่ยนแปลงที่เกิดขึ้นกับ Source Code ในโปรเจคของเรา
 
@@ -152,3 +158,5 @@ wiki: upload member’s profile images
 * reviewer (1-2 คน) ทำการ `review pull request` โดยใช้เงื่อนไขต่าง ๆ ตามที่เห็นสมควรกับการ merge แล้วจึงทำการ merge
 * หาก reviewer เห็นว่ายังไม่ผ่าน จะทำการ `request change` เพื่อให้กลับไปแก้ไข
 
+***
+[**Back to top**](#Topics)
