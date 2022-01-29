@@ -118,3 +118,37 @@ wiki: upload member’s profile images
 `Main Branches` คือ Branch หลักที่เป็นศูนย์กลาง
 * main
 * develop
+
+`Supporting Branches` คือ Branch ที่คอยสนับสนุน Branch หลัก
+* feature branches
+* release branches
+
+### Branch Main
+> เป็น branch ที่ถูกสร้างขึ้นมาเริ่มต้น โดย branch main นี้เราจะให้เป็น branch ที่ใช้สำหรับเก็บ project ทั้งหมด หรือ code ที่ใช้สำหรับ production
+
+### Branch Develop
+> ส่วนของ branch develop นั้น เราจะทำการแตกออกจาก branch main อีกที โดยเราจะให้ branch นี้ไว้สำหรับ developer ในการพัฒนาซอฟต์แวร์
+
+### Branch Feature
+> แตกออกมาจาก develop branch เพื่อพัฒนาแต่ละ feature เพื่อแบ่งส่วนการทำงานให้ชัดเจน เช่น feature ผู้ว่าจ้างประกาศรับสมัครงาน จะเป็น features/create_hiring เป็นต้น เมื่อทำแต่ละ feature เรียบร้อย จึงนำมา merge code ใน branch develop
+
+### Branch Release
+> แยกออกมาจาก develop branch ใช้สำหรับตรวจสอบซอฟต์แวร์อีกครั้งหลังจากนักพัฒนาได้ตรวจสอบจาก branch develop หากพบว่าต้องมีการแก้ไข จะทำการ merge กลับไปที่ branch develop แต่หากตรวจสอบและพบว่าสมบูรณ์แล้ว จะทำการ merge ไปที่ branch main
+
+### Branch naming convention:
+```
+- main
+- develop
+- feature/search, feature/shuffle-items
+- release/v1.0.0
+```
+
+# Team Process
+รูปแบบขั้นตอนการทำงานของทีม
+* `fork repository` หลักนั้นมาเก็บไว้ใน repository ของสมาชิกแต่ละคนเพื่อทำการแก้ไข
+* `clone repository` ลงมาในเครื่อง เพื่อแก้ไข/เพิ่มโค้ด ตามที่ต้องการ
+* `push` โค้ดที่ได้ทำการแก้ไขแล้ว
+* สร้าง `pull request` ไปที่ repository หลัก เพื่อขออนุญาต merge เข้ากับงานใน repository หลัก
+* reviewer (1-2 คน) ทำการ `review pull request` โดยใช้เงื่อนไขต่าง ๆ ตามที่เห็นสมควรกับการ merge แล้วจึงทำการ merge
+* หาก reviewer เห็นว่ายังไม่ผ่าน จะทำการ `request change` เพื่อให้กลับไปแก้ไข
+
