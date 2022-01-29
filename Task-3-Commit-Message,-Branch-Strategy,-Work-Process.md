@@ -57,3 +57,33 @@
 <td>การแก้ไขในส่วนโค้ดของซอฟต์แวร์ หรือการเพิ่มข้อมูลเนื้อหาภายใน wiki</td>
 </tr>
 
+<tr>
+<td>wiki</td>
+<td>การเพิ่มหรือการเปลี่ยนแปลงข้อมูลภายใน wiki เท่านั้น</td>
+</tr>
+</table>
+
+### Description:
+```
+- คำอธิบายเกี่ยวกับการ commit นั้น ๆ ที่อ่านแล้วสามารถเข้าใจว่า commit นั้นคืออะไร เกี่ยวกับอะไร
+- ใช้เป็นภาษาอังกฤษ
+- ความยาวไม่เกิน 75 ตัวอักษร
+```
+
+### ตัวอย่างการใช้งาน:
+```
+build: change node.js version to "16.13.2 LTS"
+```
+```
+ci: 
+```
+```
+docs: add software specification to README.md
+```
+```
+feat: search from familiar trips
+```
+```
+fix: handle search error
+```
+
