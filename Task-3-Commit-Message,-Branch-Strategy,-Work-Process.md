@@ -143,7 +143,7 @@ wiki: upload member’s profile images
 - release/v1.0.0
 ```
 
-# Team Process
+# Work Process
 รูปแบบขั้นตอนการทำงานของทีม
 * `fork repository` หลักนั้นมาเก็บไว้ใน repository ของสมาชิกแต่ละคนเพื่อทำการแก้ไข
 * `clone repository` ลงมาในเครื่อง เพื่อแก้ไข/เพิ่มโค้ด ตามที่ต้องการ
