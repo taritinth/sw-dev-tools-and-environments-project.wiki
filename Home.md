@@ -28,7 +28,7 @@
 ***
 
 ## Table of contents
-* [[Task 1 Project Management Tools|Task-1---Project-Management-Tools]]
+* [[Task 1 Project Management Tools|Task-1-Project-Management-Tools]]
 * [[Task 2 Flow|Task-2-Flow]]
 * [[Task 3 Commit Message, Branch Strategy, Work Process|Task-3-Commit-Message,-Branch-Strategy,-Work-Process]]
 
