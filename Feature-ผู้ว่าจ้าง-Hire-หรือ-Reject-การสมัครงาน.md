@@ -70,9 +70,9 @@ Response Status 200:
   },
   {
     "_id": "ObjectId(_id)",
-    "jobId": "ObjectId(jobId)",
-    "userId": "ObjectId(userId)",
-    "companyId": "ObjectId(companyId)",
+    "job": "ObjectId(jobId)",
+    "user": "ObjectId(userId)",
+    "company": "ObjectId(companyId)",
     "status": "rejected"
   }
 ]
@@ -90,7 +90,7 @@ Response Status 200:
     "_id": "ObjectId(_id)",
     "job": "ObjectId(jobId)",
     "user": "ObjectId(userId)",
-    "companyId": "ObjectId(companyId)",
+    "company": "ObjectId(companyId)",
     "status": "pending"
  }
 
@@ -123,5 +123,7 @@ Response Status 200:
 * Testing
 * Deployment - AWS
 
+### Database
+> https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Task-2-Flow
 ***
 [**Back to top**](#Feature-ผู้ว่าจ้าง-Hire-หรือ-Reject-การสมัครงาน)
