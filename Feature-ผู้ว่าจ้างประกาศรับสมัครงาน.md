@@ -67,8 +67,8 @@ Response Status 200:
 
 {
    "_id": "ObjectId(companyId)",
-   "companyName": "True Corp",
-   "companyImg": "https://i.imgur.com/tdi3NGa.png",
+   "fullName": "True Corp",
+   "profileImg": "https://i.imgur.com/tdi3NGa.png",
    "email": "true@true.co.th",
    "phone": "025665565",
    "website": "https://true.co.th"
@@ -84,8 +84,8 @@ Response Body:
 
 {
    "_id": "ObjectId(companyId)",
-   "companyName": "True Corp",
-   "companyImg": "https://i.imgur.com/tdi3NGa.png",
+   "fullName": "True Corp",
+   "profileImg": "https://i.imgur.com/tdi3NGa.png",
    "email": "true@true.co.th",
    "phone": "025665565",
    "website": "https://true.co.th"
@@ -111,8 +111,8 @@ Response Status 200:
       "_id": "ObjectId(_id)",
       "company": {
          "_id": "ObjectId(companyId)",
-         "companyName": "True Corp",
-         "companyImg": "https://i.imgur.com/tdi3NGa.png",
+         "fullName": "True Corp",
+         "profileImg": "https://i.imgur.com/tdi3NGa.png",
          "email": "true@true.co.th",
          "phone": "025665565",
          "website": "https://true.co.th"
@@ -128,8 +128,8 @@ Response Status 200:
       "_id": "ObjectId(_id)",
       "company": {
          "_id": "ObjectId(companyId)",
-         "companyName": "True Corp",
-         "companyImg": "https://i.imgur.com/tdi3NGa.png",
+         "fullName": "True Corp",
+         "profileImg": "https://i.imgur.com/tdi3NGa.png",
          "email": "true@true.co.th",
          "phone": "025665565",
          "website": "https://true.co.th"
@@ -145,8 +145,8 @@ Response Status 200:
       "_id": "ObjectId(_id)",
       "company": {
          "_id": "ObjectId(companyId)",
-         "companyName": "True Corp",
-         "companyImg": "https://i.imgur.com/tdi3NGa.png",
+         "fullName": "True Corp",
+         "profileImg": "https://i.imgur.com/tdi3NGa.png",
          "email": "true@true.co.th",
          "phone": "025665565",
          "website": "https://true.co.th"
@@ -189,6 +189,9 @@ Response Status 200:
 * Develop
 * Testing
 * Deployment - AWS
+
+### Database
+> https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Task-2-Flow
 
 ***
 [**Back to top**](#Feature-ผู้ว่าจ้างประกาศรับสมัครงาน)
