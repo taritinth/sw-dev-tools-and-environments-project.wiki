@@ -1,5 +1,12 @@
 # Topics
 
+* [**Feature: ผู้สมัครงานค้นหาและสมัครงาน**](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Feature-ผู้สมัครงานค้นหาและสมัครงาน)
+* [**Feature: ผู้สมัครงานดูประวัติการสมัครงาน**](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Feature-ผู้สมัครงานดูประวัติการสมัครงาน)
+* [**Feature: ผู้ว่าจ้างประกาศรับสมัครงาน**](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Feature-ผู้ว่าจ้างประกาศรับสมัครงาน)
+* [**Feature: ผู้ว่าจ้าง Hire หรือ Reject การสมัครงาน**](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Feature-ผู้ว่าจ้าง-Hire-หรือ-Reject-การสมัครงาน)
+
+* [**Database Collection**]( https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Task-2-Flow)
+
 * [**Commit Message**](#Commit-Message)
 * [**Branching Strategy**](#Branching-Strategy)
 * [**Work Process**](#Work-Process)
@@ -81,7 +88,7 @@
 build: change node.js version to "16.13.2 LTS"
 ```
 ```
-ci: 
+ci: changes to ci configuration files
 ```
 ```
 docs: add software specification to README.md
@@ -150,6 +157,9 @@ wiki: upload member’s profile images
 ```
 
 # Work Process
+
+<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task3/work_process.png' width='60%'></img></div><br>
+
 ### รูปแบบขั้นตอนการทำงานของทีม
 * `fork repository` หลักนั้นมาเก็บไว้ใน repository ของสมาชิกแต่ละคนเพื่อทำการแก้ไข
 * `clone repository` ลงมาในเครื่อง เพื่อแก้ไข/เพิ่มโค้ด ตามที่ต้องการ
