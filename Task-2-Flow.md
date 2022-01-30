@@ -3,224 +3,89 @@
 
 
 โดยมี features หลัก ๆ ดังนี้
-* [**Feature: ผู้สมัครงานค้นหาและสมัครงาน**](#feature-ผู้สมัครงานค้นหาและสมัครงาน)
-* [**Feature: ผู้สมัครงานดูประวัติการสมัครงาน**](#feature-ผู้สมัครงานดูประวัติการสมัครงาน)
-* [**Feature: ผู้ว่าจ้างประกาศรับสมัครงาน**](#feature-ผู้ว่าจ้างประกาศรับสมัครงาน)
-* [**Feature: ผู้ว่าจ้าง Hire หรือ Reject การสมัครงาน**](#feature-ผู้ว่าจ้าง-Hire-หรือ-Reject-การสมัครงาน)
+* [**Feature: ผู้สมัครงานค้นหาและสมัครงาน**](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Feature-ผู้สมัครงานค้นหาและสมัครงาน)
+* [**Feature: ผู้สมัครงานดูประวัติการสมัครงาน**](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Feature-ผู้สมัครงานดูประวัติการสมัครงาน)
+* [**Feature: ผู้ว่าจ้างประกาศรับสมัครงาน**](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Feature-ผู้ว่าจ้างประกาศรับสมัครงาน)
+* [**Feature: ผู้ว่าจ้าง Hire หรือ Reject การสมัครงาน**](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Feature-ผู้ว่าจ้าง-Hire-หรือ-Reject-การสมัครงาน)
 
-# Feature ผู้สมัครงานค้นหาและสมัครงาน
+# Database Collection
+> แอปพลิเคชัน JobJab เลือกใช้ MondoDB เป็น Database ซึ่งมีภาพรวม Database Collection ดังนี้
+> * Jobs
+> * Users
+> * Applications
 
-### User Flow
-<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/feat1_userflow.png' width='100%'></img></div>
-
-### UI Flow
-<div align='center'>
-<table>
-<tr>
-<td><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/home_page.png' width='100%'></img>
-</td>
-<td><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/profile_page.png' width='100%'></img></td>
-</tr>
-<tr>
-<th>Home Page</th>
-<th>Profile Page</img></th>
-</tr>
-<tr>
-<td><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/search_for_page.png' width='100%'></img>
-</td>
-<td><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/apply_page.png' width='100%'></img></td>
-</tr>
-<tr>
-<th>Search Jobs Page</th>
-<th>Apply Page</img></th>
-</tr>
-</table>
-</div>
-
-
-### Acceptance Test
-> [**https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=0**](https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=0)
-
-### Technical
-<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task2/technical_flow.png' width='50%'></img></div>
-<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task2/database_flow.png' width='50%'></img></div>
-
-#### Frontend
-* UI Design
-* Coding - Nuxt.js
-* Testing
-* Deployment - AWS
-
-#### Backend
-* API Design
+* `Jobs` คือ Collection สำหรับเก็บข้อมูลประกาศการรับสมัครงาน
 ```
-GET /profiles/:userId
-POST /profiles/:userId
-POST /search
-POST /applications
+{
+    "company": ObjectId,
+    "jobTitle": {
+      type: String,
+      required: true
+    },
+    "jobDesc": {
+      type: String,
+      required: true
+    },
+    "jobType": {
+      type: String,
+      enum : ['internship','fulltime','parttime'],
+      default: 'fulltime'
+    },
+     "startDate": Date,
+     "endDate": Date,
+     "createDate": Date
+}
 ```
-* Develop
-* Testing
-* Deployment - AWS
 
-#### Database
-* MongoDB
+* `Users` คือ Collection สำหรับเก็บข้อมูลผู้ใช้ซึ่งแบ่งเป็น 2 ประเภท ได้แก่ ผู้สมัครงาน (Applicant) และ บริษัทผู้ว่าจ้าง (Company) 
 
-***
-
-# Feature ผู้สมัครงานดูประวัติการสมัครงาน
-
-### User Flow
-<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/feat2_userflow.png' width='60%'></img></div>
-
-### UI Flow
-<div align='center'>
-<table>
-<tr>
-<td><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/home_page.png' width='100%'></img>
-</td>
-<td><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/applied_page.png' width='100%'></img></td>
-</tr>
-<tr>
-<th>Home Page</th>
-<th>Applied Page</img></th>
-</tr>
-</table>
-</div>
-
-
-### Acceptance Test
-> [**https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=482962811**](https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=482962811)
-
-### Technical
-
-<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task2/technical_flow.png' width='50%'></img></div>
-<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task2/database_flow.png' width='50%'></img></div>
-
-#### Frontend
-* UI Design
-* Coding - Nuxt.js
-* Testing
-* Deployment - AWS
-
-#### Backend
-* API Design
 ```
-GET /applications/:userId
+{
+   "type": {
+        type: String,
+        enum : ['user','company'],
+        default: 'user'
+    },
+   "fullName": {
+        type: String,
+        required: true
+    },
+   "email": {
+        type: String,
+        required: true
+    },
+   "phone": {
+        type: String,
+        required: true
+    },
+   "password": {
+        type: String,
+        required: true
+    },
+   "profileImg": {
+        type: String,
+        required: true
+    },
+   "lookingFor": Array,	 	// For Normal User
+   "educations": Array, 	// For Normal User
+   "jobType": String 		// For Normal User
+}
 ```
-* Develop
-* Testing
-* Deployment - AWS
 
-#### Database
-* MongoDB
+* `Applications` คือ Collection สำหรับเก็บข้อมูลใบสมัครงานของผู้สมัครงานที่ยื่นเข้ามาทั้งหมด
 
-***
-
-# Feature: ผู้ว่าจ้างประกาศรับสมัครงาน
-
-### User Flow
-<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/feat3_userflow.png' width='100%'></img></div>
-
-### UI Flow
-<div align='center'>
-<table>
-<tr>
-<td><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/home_page_company.png' width='100%'></img>
-</td>
-<td><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/profile_page_company.png' width='100%'></img></td>
-</tr>
-<tr>
-<th>Home Page</th>
-<th>Profile Page</img></th>
-</tr>
-<tr>
-<th colspan="2"><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/create_hiring_page_company.png' width='50%'></img>
-</th>
-</tr>
-<tr>
-<th colspan="2">Create Hiring Page</th>
-</tr>
-</table>
-</div>
-
-### Acceptance Test
-> [**https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=101130074**](https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=101130074)
-
-
-### Technical
-<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task2/technical_flow.png' width='50%'></img></div>
-<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task2/database_flow.png' width='50%'></img></div>
-
-#### Frontend
-* UI Design
-* Coding - Nuxt.js
-* Testing
-* Deployment - AWS
-
-#### Backend
-* API Design
 ```
-GET /announcements/:companyId
-GET /profiles/:companyId
-POST /profiles/:companyId
-POST /announcements
+{
+    "job": ObjectId,
+    "user": ObjectId,
+    "company": ObjectId,
+    "status": {
+        type: String,
+        enum : ['pending','hired','rejected'],
+        default: 'pending'
+    },
+ }
 ```
-* Develop
-* Testing
-* Deployment - AWS
-
-#### Database
-* MongoDB
-
-***
-
-# Feature ผู้ว่าจ้าง Hire หรือ Reject การสมัครงาน
-
-### User Flow
-<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/feat4_userflow.png' width='60%'></img></div>
-
-
-### UI Flow
-<div align='center'>
-<table>
-<tr>
-<td><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/home_page.png' width='100%'></img>
-</td>
-<td><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/application_page_company.png' width='100%'></img></td>
-</tr>
-<tr>
-<th>Home Page</th>
-<th>Application Page</img></th>
-</tr>
-</table>
-</div>
-
-
-### Acceptance Test
-> [**https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=1130105773**](https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=1130105773)
-
-### Technical
-<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task2/technical_flow.png' width='50%'></img></div>
-<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main//wiki/task2/database_flow.png' width='50%'></img></div>
-
-#### Frontend
-* UI Design
-* Coding - Nuxt.js
-* Testing
-* Deployment - AWS
-
-#### Backend
-* API Design
-```
-PUT /applications/:id
-```
-* Develop
-* Testing
-* Deployment - AWS
-
-#### Database
-* MongoDB
 
 ***
 [**Back to top**](#Flow-of-Jobjab)
