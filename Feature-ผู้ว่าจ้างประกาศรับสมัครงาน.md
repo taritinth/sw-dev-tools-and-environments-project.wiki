@@ -1,4 +1,4 @@
-# Feature ผู้ว่าจ้างประกาศรับสมัครงาน
+# Flow ผู้ว่าจ้างประกาศรับสมัครงาน
 
 * [**User Flow**](#User-Flow)
 * [**UI Flow**](#UI-Flow)
@@ -194,4 +194,4 @@ Response Status 200:
 > https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Task-2-Flow
 
 ***
-[**Back to top**](#Feature-ผู้ว่าจ้างประกาศรับสมัครงาน)
+[**Back to top**](#Flow-ผู้ว่าจ้างประกาศรับสมัครงาน)
