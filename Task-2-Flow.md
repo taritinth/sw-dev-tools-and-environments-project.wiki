@@ -66,6 +66,7 @@
         type: String,
         required: true
     },
+   "website": String,
    "lookingFor": Array,	 	// For Normal User
    "educations": Array, 	// For Normal User
    "jobType": String 		// For Normal User
