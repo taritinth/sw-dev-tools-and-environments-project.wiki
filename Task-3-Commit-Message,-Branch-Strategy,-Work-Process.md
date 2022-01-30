@@ -11,17 +11,6 @@
 * [**Branching Strategy**](#Branching-Strategy)
 * [**Work Process**](#Work-Process)
 
-`Supporting Branches` คือ Branch ที่คอยสนับสนุน Branch หลัก
-* feature branches
-* release branches
-
-### Branch Main
-> เป็น branch ที่ถูกสร้างขึ้นมาเริ่มต้น โดย branch main นี้เราจะให้เป็น branch ที่ใช้สำหรับเก็บ project ทั้งหมด หรือ code ที่ใช้สำหรับ production
-
-### Branch Develop
-> ส่วนของ branch develop นั้น เราจะทำการแตกออกจาก branch main อีกที โดยเราจะให้ branch นี้ไว้สำหรับ developer ในการพัฒนาซอฟต์แวร์
-
-### Branch Feature
 > แตกออกมาจาก develop branch เพื่อพัฒนาแต่ละ feature เพื่อแบ่งส่วนการทำงานให้ชัดเจน เช่น feature ผู้ว่าจ้างประกาศรับสมัครงาน จะเป็น features/create_hiring เป็นต้น เมื่อทำแต่ละ feature เรียบร้อย จึงนำมา merge code ใน branch develop
 
 ### Branch Release
