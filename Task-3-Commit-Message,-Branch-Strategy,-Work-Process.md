@@ -11,31 +11,6 @@
 * [**Branching Strategy**](#Branching-Strategy)
 * [**Work Process**](#Work-Process)
 
-### ตัวอย่างการใช้งาน:
-```
-build: change node.js version to "16.13.2 LTS"
-```
-```
-ci: changes to ci configuration files
-```
-```
-docs: add software specification to README.md
-```
-```
-feat: search from familiar trips
-```
-```
-fix: handle search error
-```
-
-```
-perf: speed up sql queries
-```
-```
-refactor: separate components
-```
-```
-style: add hours ago for unlockerView
 ```
 ```
 test: edit test suites
