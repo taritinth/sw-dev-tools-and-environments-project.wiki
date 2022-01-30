@@ -71,8 +71,7 @@ Response Status 200:
 
 {
   "_id": "ObjectId(_id)",
-  "img": "https://i.imgur.com/tdi3NGa.png",
-  "username": "john",
+  "profileImg": "https://i.imgur.com/tdi3NGa.png",
   "fullName": "John Doe",
   "email": "johndoe@gmail.com",
   "education": "KMITL",
@@ -95,9 +94,17 @@ Request Body:
 
 {
   "_id": "ObjectId(_id)",
-  "img": "https://i.imgur.com/tdi3NGa.png",
-  "username": "john",
-  "fullName": "John Doeeeee"
+  "profileImg": "https://i.imgur.com/tdi3NGa.png",
+  "fullName": "John Doe",
+  "email": "johndoe@gmail.com",
+  "education": "KMITL",
+  "phone": "0997523664",
+  "lookingFor": [
+    "full-stack developer",
+    "backend developer",
+    "ux/ui designer"
+  ],
+  "jobType": "internship"
 }
 
 Response Status 200:
@@ -131,8 +138,8 @@ Response Status 200:
       "_id": "ObjectId(_id)",
       "company": {
          "_id": "ObjectId(companyId)",
-         "companyName": "True Corp",
-         "companyImg": "https://i.imgur.com/tdi3NGa.png",
+         "fullName": "True Corp",
+         "profileImg": "https://i.imgur.com/tdi3NGa.png",
          "email": "true@true.co.th",
          "phone": "025665565",
          "website": "https://true.co.th"
@@ -148,8 +155,8 @@ Response Status 200:
       "_id": "ObjectId(_id)",
       "company": {
          "_id": "ObjectId(companyId)",
-         "companyName": "True Corp",
-         "companyImg": "https://i.imgur.com/tdi3NGa.png",
+         "fullName": "True Corp",
+         "profileImg": "https://i.imgur.com/tdi3NGa.png",
          "email": "true@true.co.th",
          "phone": "025665565",
          "website": "https://true.co.th"
@@ -165,8 +172,8 @@ Response Status 200:
       "_id": "ObjectId(_id)",
       "company": {
          "_id": "ObjectId(companyId)",
-         "companyName": "True Corp",
-         "companyImg": "https://i.imgur.com/tdi3NGa.png",
+         "fullName": "True Corp",
+         "profileImg": "https://i.imgur.com/tdi3NGa.png",
          "email": "true@true.co.th",
          "phone": "025665565",
          "website": "https://true.co.th"
