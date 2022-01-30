@@ -7,6 +7,6 @@
 
 * [**Database Collection**]( https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Task-2-Flow)
 
-* [**Commit Message**](#Commit-Message)
-* [**Branching Strategy**](#Branching-Strategy)
-* [**Work Process**](#Work-Process)
+* [**Commit Message**](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Commit-Message)
+* [**Branching Strategy**](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Branching-Strategy)
+* [**Work Process**](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Work-Process)
