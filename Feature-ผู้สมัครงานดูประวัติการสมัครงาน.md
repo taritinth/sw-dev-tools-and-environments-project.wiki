@@ -1,4 +1,4 @@
-# Feature ผู้สมัครงานดูประวัติการสมัครงาน
+# Flow ผู้สมัครงานดูประวัติการสมัครงาน
 
 * [**User Flow**](#User-Flow)
 * [**UI Flow**](#UI-Flow)
@@ -79,4 +79,4 @@ Response Status 200:
 ### Database
 > https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Task-2-Flow
 ***
-[**Back to top**](#Feature-ผู้สมัครงานดูประวัติการสมัครงาน)
+[**Back to top**](#Flow-ผู้สมัครงานดูประวัติการสมัครงาน)
