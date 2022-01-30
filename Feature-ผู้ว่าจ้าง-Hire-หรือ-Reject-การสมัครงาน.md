@@ -1,4 +1,4 @@
-# Feature ผู้ว่าจ้าง Hire หรือ Reject การสมัครงาน
+# Flow ผู้ว่าจ้าง Hire หรือ Reject การสมัครงาน
 
 * [**User Flow**](#User-Flow)
 * [**UI Flow**](#UI-Flow)
@@ -126,4 +126,4 @@ Response Status 200:
 ### Database
 > https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Task-2-Flow
 ***
-[**Back to top**](#Feature-ผู้ว่าจ้าง-Hire-หรือ-Reject-การสมัครงาน)
+[**Back to top**](#Flow-ผู้ว่าจ้าง-Hire-หรือ-Reject-การสมัครงาน)
