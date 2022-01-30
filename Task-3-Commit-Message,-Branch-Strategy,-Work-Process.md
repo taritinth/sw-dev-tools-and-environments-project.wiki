@@ -11,31 +11,6 @@
 * [**Branching Strategy**](#Branching-Strategy)
 * [**Work Process**](#Work-Process)
 
-
-<td>การเปลี่ยนแปลงที่เกี่ยวกับเอกสาร (documentation)</td>
-</tr>
-<tr>
-<td>feat</td>
-<td>การเพิ่มฟีเจอร์ใหม่ของซอฟต์แวร์</td>
-</tr>
-<tr>
-<td>fix</td>
-<td>การแก้ไขบัคต่าง ๆ</td>
-</tr>
-<tr>
-<td>perf</td>
-<td>การเปลี่ยนแปลงโค้ดที่เพิ่มประสิทธิภาพการทำงานของซอฟต์แวร์</td>
-</tr>
-<tr>
-<td>refactor</td>
-<td>การเปลี่ยนแปลงที่เกี่ยวกับ refactoring code</td>
-</tr>
-<tr>
-<td>style</td>
-<td>การเปลี่ยนแปลงที่ไม่เกี่ยวข้องกับการทำงานของโค้ด เช่น white-space, formatting, missing semi-colons, etc</td>
-</tr>
-<tr>
-<td>test</td>
 <td>การเพิ่ม tests หรือแก้ไข tests ที่มีอยู่</td>
 </tr>
 <tr>
