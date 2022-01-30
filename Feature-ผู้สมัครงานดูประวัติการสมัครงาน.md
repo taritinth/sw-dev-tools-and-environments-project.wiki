@@ -48,6 +48,7 @@
 
 ### Backend
 #### API Design
+* Get Applications List
 ```
 GET /applications/user/:userId
 
@@ -75,5 +76,7 @@ Response Status 200:
 * Testing
 * Deployment - AWS
 
+### Database
+> https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Task-2-Flow
 ***
 [**Back to top**](#Feature-ผู้สมัครงานดูประวัติการสมัครงาน)
