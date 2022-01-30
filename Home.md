@@ -2,6 +2,11 @@
 
 ![MasterHead](https://miro.medium.com/max/2000/1*2mGI64w7ggN1uIMmMCL9bg.gif)
 
+
+## Table of contents
+* [[Task 1 Project Management Tools|Task-1-Project-Management-Tools]]
+* [[Task 2 Flow|Task-2-Flow]]
+* [[Task 3 Commit Message, Branch Strategy, Work Process|Task-3-Commit-Message,-Branch-Strategy,-Work-Process]]
 ##  **Members**
 
 
@@ -25,12 +30,6 @@
 
 </table>
 
-***
-
-## Table of contents
-* [[Task 1 Project Management Tools|Task-1-Project-Management-Tools]]
-* [[Task 2 Flow|Task-2-Flow]]
-* [[Task 3 Commit Message, Branch Strategy, Work Process|Task-3-Commit-Message,-Branch-Strategy,-Work-Process]]
 
 
 
