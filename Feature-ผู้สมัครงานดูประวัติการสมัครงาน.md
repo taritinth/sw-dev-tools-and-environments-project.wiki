@@ -50,7 +50,9 @@
 #### API Design
 * Get Applications List
 ```
-GET /applications/user/:userId
+GET /applications/:id
+
+Authorization : **Required**
 
 Response Status 200:
 
