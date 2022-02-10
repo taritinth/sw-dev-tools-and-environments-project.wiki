@@ -49,8 +49,9 @@
 ### Backend
 #### API Design
 * Get Applications List
+
 ```
-GET /applications/:id
+GET /applications
 
 Authorization : **Required**
 
@@ -72,6 +73,25 @@ Response Status 200:
     "status": "rejected"
   }
 ]
+
+```
+
+* View Applications Details
+
+```
+GET /applications/:id
+
+Authorization : **Required**
+
+Response Status 200:
+
+{
+    "_id": "ObjectId(_id)",
+    "job": "ObjectId(jobId)",
+    "user": "ObjectId(userId)",
+    "company": "ObjectId(companyId)",
+    "status": "pending"
+ }
 
 ```
 * Develop
