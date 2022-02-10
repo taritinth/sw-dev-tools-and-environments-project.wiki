@@ -56,7 +56,9 @@
 * Get Applications List
 
 ```
-GET /applications/company/:companyId
+GET /applications
+
+Authorization : **Required**
 
 Response Status 200:
 
@@ -82,7 +84,9 @@ Response Status 200:
 * View Applications Details
 
 ```
-GET /applications/view/:id
+GET /applications/:id
+
+Authorization : **Required**
 
 Response Status 200:
 
@@ -99,7 +103,9 @@ Response Status 200:
 * Update Applications Status
 
 ```
-PUT /applications/update/:id
+PUT /applications/:id
+
+Authorization : **Required**
 
 Request Body: 
 
