@@ -19,7 +19,7 @@
 > ส่วนของ branch develop นั้น เราจะทำการแตกออกจาก branch main อีกที โดยเราจะให้ branch นี้ไว้สำหรับ developer ในการพัฒนาซอฟต์แวร์
 
 ### Branch Feature
-> แตกออกมาจาก develop branch เพื่อพัฒนาแต่ละ feature เพื่อแบ่งส่วนการทำงานให้ชัดเจน เช่น feature ผู้ว่าจ้างประกาศรับสมัครงาน จะเป็น features/create_hiring เป็นต้น เมื่อทำแต่ละ feature เรียบร้อย จึงนำมา merge code ใน branch develop
+> แตกออกมาจาก develop branch เพื่อพัฒนาแต่ละ feature เพื่อแบ่งส่วนการทำงานให้ชัดเจน เช่น feature ที่เกี่ยวข้องกับผู้ว่าจ้าง จะเป็น features/employers เป็นต้น เมื่อทำแต่ละ feature เรียบร้อย จึงนำมา merge code ใน branch develop
 
 ### Branch Release
 > แยกออกมาจาก develop branch ใช้สำหรับตรวจสอบซอฟต์แวร์อีกครั้งหลังจากนักพัฒนาได้ตรวจสอบจาก branch develop หากพบว่าต้องมีการแก้ไข จะทำการ merge กลับไปที่ branch develop แต่หากตรวจสอบและพบว่าสมบูรณ์แล้ว จะทำการ merge ไปที่ branch main
