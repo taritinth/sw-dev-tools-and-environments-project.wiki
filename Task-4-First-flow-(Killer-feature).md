@@ -58,7 +58,13 @@
 
 # Deployment
 
-* [Go to JobJab](http://18.140.121.44/)
+* [คลิกที่นี่เพื่อทดลองใช้งาน | JobJab](http://18.140.121.44/)   
+
+**Username & Password `สำหรับอาจารย์เท่านั้น`**
+```
+Username: somkiat.p@gmail.com
+Password: 123456
+```
 
 ### Amazon ECS
 <div align='center'>
