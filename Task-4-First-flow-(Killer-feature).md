@@ -25,3 +25,34 @@
 
 * เมื่อผู้ใช้ (ผู้สมัครงาน) เข้ามายังหน้า `Home Page` จะพบกับ banner ที่สามารถไปยังหน้าค้นหางานประเภทต่าง ๆ ได้แก่ การฝึกงาน, งาน Part-time และงาน Full-time
 * ในแต่ละ banner จะมีปุ่ม Explore สำหรับเข้าไปยังหน้าประกาศรับงานประเภทนั้น ๆ
+* ด้านซ้ายมือของผู้ใช้จะเป็น side bar ที่รวบรวม link ไปยังหน้าต่าง ๆ ได้แก่ Profile, Home, Search และ Applied
+
+### Profile Page
+<div align='center'>
+<img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task4/profile.png' width='60%'></img></div><br>
+
+* เมื่อผู้ใช้ (ผู้สมัครงาน) เข้ามายังหน้า `Profile Page` ผู้ใช้จะสามารถกรอกฟอร์มเพื่อสร้างโปรไฟล์ของตนเองได้ โดยฟอร์มจะประกอบไปด้วย ภาพโปรไฟล์ ชื่อจริง-นามสกุล การศึกษา อีเมล เบอร์โทรศัพท์ และไฟล์เรซูเม่
+* ด้านล่างของฟอร์มจะเป็นปุ่ม Save เพื่อยืนยันการสร้างโปรไฟล์ของผู้ใช้
+* ถ้าผู้ใช้ต้องการแก้ไขข้อมูลโปรไฟล์ ก็สามารถมาแก้ไขได้ที่หน้า `Profile Page` เช่นกัน
+
+### Search Jobs Page
+<div align='center'>
+<img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task4/searchjob.png' width='60%'></img></div><br>
+
+* เมื่อผู้ใช้ (ผู้สมัครงาน) เข้ามายังหน้า `Search Jobs Page` ผู้ใช้จะเห็นงานแต่ละ Position ที่ทางบริษัทแต่ละบริษัทประกาศหาพนักงาน และแสดงแต่ละประเภทงาน ได้แก่  การฝึกงาน, งาน Part-time และงาน Full-time
+* ด้านบนมี Search bar สำหรับผู้ใช้ที่ต้องการค้นหาเฉพาะตำแหน่งงานที่ต้องการ  และมี  filter ด้านขวามือ เพื่อฟิลเตอร์ลักษณะของงาน
+
+### Apply Page
+<div align='center'>
+<img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task4/apply.png' width='60%'></img></div><br>
+
+* เมื่อผู้ใช้ (ผู้สมัครงาน) เข้ามายังหน้า Search Job และกดไปยังงานที่ตนเองมีความสนใจ website จะ interact เป็น modal `Apply Page` ขึ้นมา ภายใน modal จะเป็น description เพิ่มเติมเกี่ยวกับงานนั้น ๆ เช่น หน้าที่ความรับผิดชอบ คุณสมบัติ เป็นต้น
+
+* มุมขวาล่างของ modal `Apply Page` จะเป็นปุ่ม Apply เพื่อยื่นสมัคร ซึ่งจะส่งโปรไฟล์ทั้งหมดของผู้สมัครคนนั้น ๆ ไปยังบริษัทที่รับสมัครงานดังกล่าว
+
+## Acceptance Test
+> [**https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=0**](https://docs.google.com/spreadsheets/d/1DrzDDl_gk4Mh4RM-w8MI612OaUO3hKdxE0LmQdMj6oE/edit#gid=0)
+
+# List of tasks
+> [JobJab - Asana](https://app.asana.com/0/1201703511318745/board)
+
