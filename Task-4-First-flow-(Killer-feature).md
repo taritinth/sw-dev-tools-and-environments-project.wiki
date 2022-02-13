@@ -56,3 +56,35 @@
 # List of tasks
 > [JobJab - Asana](https://app.asana.com/0/1201703511318745/board)
 
+# Deployment
+
+* [Go to JobJab](http://18.140.121.44/)
+
+### Amazon ECS
+<div align='center'>
+<img src='https://d1.awsstatic.com/product-page-diagram_Amazon-ECS%402x.0d872eb6fb782ddc733a27d2bb9db795fed71185.png' width='60%'></img></div><br>
+
+> Amazon ECS คือบริการจัดประสานคอนเทนเนอร์ที่มีการจัดการเต็มรูปแบบ ซึ่งช่วยให้ติดตั้งใช้จริง จัดการ และปรับขนาดแอปพลิเคชันที่มีคอนเทนเนอร์ได้
+
+### Amazon EC2
+<div align='center'>
+<img src='https://d1.awsstatic.com/products/EC2/Spot/product-page-diagram_EC2-Spot-Instances.6c3c51f4c6a28cd71d8fef8231510b5619e84eea.png' width='60%'></img></div><br>
+
+> Amazon Elastic Compute Cloud (Amazon EC2) นำเสนอแพลตฟอร์มการประมวลผลที่หลากหลาย โดยมีมากกว่า 475 อินสแตนซ์และตัวเลือกล่าสุดของโปรเซสเซอร์ พื้นที่จัดเก็บ ระบบเครือข่าย ระบบปฏิบัติการ และโมเดลการซื้อ เพื่อช่วยให้ตอบสนองความต้องการด้านปริมาณงานได้อย่างมีประสิทธิภาพ
+
+### Amazon ECR
+<div align='center'>
+<img src='https://d1.awsstatic.com/legal/AmazonElasticContainerRegistry/Product-Page-Diagram_Amazon-ECR.2f9e7f26ef78f4dc6f058f7eeb07cf696f6951c1.png' width='60%'></img></div><br>
+
+> Amazon ECR คือคอนเทนเนอร์รีจิสทรีที่มีการจัดการอย่างเต็มรูปแบบซึ่งนำเสนอการโฮสต์ประสิทธิภาพสูง สามารถปรับใช้อิมเมจและสิ่งประดิษฐ์ของแอปพลิเคชันได้ทุกที่
+
+### Amazon S3
+<div align='center'>
+<img src='https://d1.awsstatic.com/s3-pdp-redesign/product-page-diagram_Amazon-S3_HIW.cf4c2bd7aa02f1fe77be8aa120393993e08ac86d.png' width='60%'></img></div><br>
+
+> Amazon Simple Storage Service (Amazon S3) คือบริการจัดเก็บในรูปแบบอ็อบเจกต์ที่มอบความสามารถในการปรับขนาด ความพร้อมใช้งานของข้อมูล ความปลอดภัย และประสิทธิภาพระดับชั้นนำในอุตสาหกรรม
+
+# Demo and Review
+
+> Video: [Jobjab-Demo](https://www.youtube.com/watch?v=ffacsrtUVbQ)
+
