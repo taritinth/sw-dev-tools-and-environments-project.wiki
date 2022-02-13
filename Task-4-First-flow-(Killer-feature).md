@@ -86,5 +86,36 @@
 
 # Demo and Review
 
-> Video: [Jobjab-Demo](https://www.youtube.com/watch?v=ffacsrtUVbQ)
+> Video: [JobJab-Demo](https://www.youtube.com/watch?v=ffacsrtUVbQ)
+
+
+# Coding with Team
+### Commit message format
+<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task4/commitmessage.png' width='60%'></img>
+<p>Task in project management tools (Asana)</p>
+</div><br>
+
+<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task4/commitmessage2.png' width='60%'></img>
+<p>Commit Message (Github)</p>
+</div><br>
+
+* [Go to Commit Message](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Commit-Message)
+
+### Collaboration with Branch strategy
+<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task4/branches.png' width='60%'></img></div><br>
+
+* [Go to Branching Strategy](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Branching-Strategy)
+
+### Pull Requests
+<div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task4/pullrequest.png' width='60%'></img></div><br>
+
+* สร้าง `pull request` ไปที่ `branch developer` เพื่อขออนุญาต merge เข้ากับงานใน branch หลัก (branch developer)
+* reviewer (สมาชิกในทีมที่เหลือ) ทำการ `review pull request` โดยใช้ `เงื่อนไข` ต่าง ๆ ตามที่เห็นสมควรกับการ merge แล้วจึงทำการ merge
+* หาก reviewer เห็นว่ายังไม่ผ่าน จะทำการ `request change` เพื่อให้กลับไปแก้ไข
+
+* [Go to Work Process](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Work-Process)
+
+***
+[**Back to top**](#Killer-feature---ผู้สมัครงานค้นหาและสมัครงาน)
+
 
