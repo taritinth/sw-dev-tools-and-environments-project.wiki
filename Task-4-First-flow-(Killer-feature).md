@@ -8,6 +8,11 @@
 * [**Demo and Review**](#Demo-and-Review)
 * [**Coding with Team**](#Coding-with-Team)
 
+### off-topic
+* [**Problems**](#Problems)
+
+***
+
 ## User Flow
 <div align='center'><img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task2/feat1_userflow.png' width='100%'></img></div><br>
 
@@ -120,6 +125,17 @@ Password: 123456
 * หาก reviewer เห็นว่ายังไม่ผ่าน จะทำการ `request change` เพื่อให้กลับไปแก้ไข
 
 * [Go to Work Process](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Work-Process)
+
+# Problems
+### package-lock.json และ yarn.lock
+
+* `problem`: 2 ไฟล์นี้เกิดโดยอัตโนมัติจากการ build project โดยใช้ npm install และ yarn install โดยไฟล์นี้จะใช้สำหรับเก็บรายชื่อของแพ็กเกจที่ถูกใช้โดยแพ็กเกจที่ใช้ในโปรเจ็คที่ระบุในไฟล์ package.json ซึ่งช่วยแก้ปัญหาการขัดแย้งกันระหว่างเวอร์ชันของแพ็กเกจ ปัญหาคือ `ไฟล์เหล่านี้ทำให้โปรเจคเกิด line change มาก`   
+
+* `solution`: ก่อนการ PR เข้ามาภายใน branch พวกเราได้พูดคุยกันภายในทีมว่าถ้าไม่อัพ 2 ไฟล์นี้จะมีผลกระทบต่อการพัฒนาหรือไม่ จากการไปศึกษามีหลาย ๆ ที่`แนะนำให้นำไฟล์เหล่านี้ขึ้น git` เพราะช่วยให้เวอร์ชันของแพ็คเกจของแต่ละ developer ตรงกัน
+
+> What is the role of the package-lock.json? https://stackoverflow.com/questions/44297803/what-is-the-role-of-the-package-lock-json
+
+> Do I commit the package-lock.json file created by npm 5? https://stackoverflow.com/questions/44206782/do-i-commit-the-package-lock-json-file-created-by-npm-5?rq=1   
 
 ***
 [**Back to top**](#Killer-feature---ผู้สมัครงานค้นหาและสมัครงาน)
