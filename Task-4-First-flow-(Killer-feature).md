@@ -137,6 +137,18 @@ Password: 123456
 
 > Do I commit the package-lock.json file created by npm 5? https://stackoverflow.com/questions/44206782/do-i-commit-the-package-lock-json-file-created-by-npm-5?rq=1   
 
+พวกเราจึงตัดสินใจนำ 2 ไฟล์นี้เข้ามา แต่พวกเราก็ต้องยอมรับ line change ที่เพิ่มมากขึ้นด้วย ซึ่งปัญหานี้ทางทีมจะแก้ไขโดย`ช่วยกันปรับ line change ร่วมกัน`   
+<br>
+
+### Anonymous account
+* `problem`: ตลอดระยะเวลาการทำงาน พวกเราได้ใช้ git-quick-stats เพื่อ detect line change และ participate ในการทำงาน ปัญหาคือ หลังจาก commit ไป ได้เกิด account ที่ซ้ำซ้อนขึ้นโดยไม่ทราบสาเหตุทั้ง ๆ ที่ทุกคนใช้ account เดิมในการใช้งาน git version control
+
+* `solution`: เมื่อพบปัญหาและพูดคุยกับทางทีม จึงตัดสินใจว่าจะรวบรวมแอคเคาท์ stats เพื่อแจ้งให้ทีมทราบ ดังนี้
+git-quick-stats ในส่วนของ code ล่าสุด
+```
+total 377548
+
+
 ***
 [**Back to top**](#Killer-feature---ผู้สมัครงานค้นหาและสมัครงาน)
 
