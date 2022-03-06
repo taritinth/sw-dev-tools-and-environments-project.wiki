@@ -8,6 +8,7 @@
 * [[Task 2 Flow|Task-2-Flow]]
 * [[Task 3 Commit Message, Branch Strategy, Work Process|Task-3-Commit-Message,-Branch-Strategy,-Work-Process]]
 * [[Task 4 First flow (Killer feature)|Task-4-First-flow-(Killer-feature)]]
+* [[Task 5 Project Structure, Testing Strategies|Task-5-Project-Structure,-Testing-Strategies]]
 ##  **Members**
 
 
