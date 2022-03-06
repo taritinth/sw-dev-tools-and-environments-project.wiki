@@ -41,8 +41,8 @@
 <tr>
 <td>5</td>
 <td>angellllegna</td>
-<td> (0%)</td>
-<td> (0%)</td>
+<td> 17%</td>
+<td> 17%</td>
 </tr>
 <tr>
 <td>6</td>
@@ -87,8 +87,8 @@
 <tr>
 <td>5</td>
 <td>angellllegna</td>
-<td> (0%)</td>
-<td> (0%)</td>
+<td> 22%</td>
+<td> 22%</td>
 </tr>
 <tr>
 <td>6</td>
