@@ -57,3 +57,43 @@
 <tr>
 <th>No.</th>
 <th>Name</th>
+<th>Line Change (%)</th>
+<th>No. of Commit (%)</th>
+</tr>
+<tr>
+<td>1</td>
+<td>kulasatee</td>
+<td> (0%)</td>
+<td> (0%)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>BeanCyw</td>
+<td> (0%)</td>
+<td> (0%)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>taritinth</td>
+<td> (0%)</td>
+<td> (0%)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>maurelle</td>
+<td> (0%)</td>
+<td> (0%)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>angellllegna</td>
+<td> (0%)</td>
+<td> (0%)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>thescenez</td>
+<td> (0%)</td>
+<td> (0%)</td>
+</tr>
+</table>
