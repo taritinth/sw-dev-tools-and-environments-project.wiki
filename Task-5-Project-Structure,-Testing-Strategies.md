@@ -23,8 +23,8 @@
 <tr>
 <td>2</td>
 <td>BeanCyw</td>
-<td> (0%)</td>
-<td> (0%)</td>
+<td> 17%</td>
+<td> 17%</td>
 </tr>
 <tr>
 <td>3</td>
@@ -69,8 +69,8 @@
 <tr>
 <td>2</td>
 <td>BeanCyw</td>
-<td> (0%)</td>
-<td> (0%)</td>
+<td> 15%</td>
+<td> 12%</td>
 </tr>
 <tr>
 <td>3</td>
