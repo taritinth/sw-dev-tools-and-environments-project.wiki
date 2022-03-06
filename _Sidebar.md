@@ -14,3 +14,4 @@
     * [Project Structure](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Project-Structure)
     * [Testing strategies](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Testing-strategies)
     * [Testing our project](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Testing-our-project)
+    * [Testing result and Code Coverage](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Testing-result-and-Code-Coverage)
