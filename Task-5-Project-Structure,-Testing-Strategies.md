@@ -35,8 +35,8 @@
 <tr>
 <td>4</td>
 <td>maurelle</td>
-<td> (0%)</td>
-<td> (0%)</td>
+<td> 17%</td>
+<td> 17%</td>
 </tr>
 <tr>
 <td>5</td>
@@ -81,8 +81,8 @@
 <tr>
 <td>4</td>
 <td>maurelle</td>
-<td> (0%)</td>
-<td> (0%)</td>
+<td> 15%</td>
+<td> 8%</td>
 </tr>
 <tr>
 <td>5</td>
