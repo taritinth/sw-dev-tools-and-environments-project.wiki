@@ -17,8 +17,8 @@
 <tr>
 <td>1</td>
 <td>kulasatee</td>
-<td> (0%)</td>
-<td> (0%)</td>
+<td> 17%</td>
+<td> 17%</td>
 </tr>
 <tr>
 <td>2</td>
@@ -63,8 +63,8 @@
 <tr>
 <td>1</td>
 <td>kulasatee</td>
-<td> (0%)</td>
-<td> (0%)</td>
+<td> 18%</td>
+<td> 14%</td>
 </tr>
 <tr>
 <td>2</td>
