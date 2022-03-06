@@ -10,3 +10,6 @@
     * [Branching Strategy](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Branching-Strategy)
     * [Work Process](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Work-Process)
   * [Task 4: First flow (Killer feature)](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Task-4-First-flow-(Killer-feature))
+  * [Task 5: Project Structure, Testing Strategies](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Task-5-Project-Structure,-Testing-Strategies)
+    * [Project Structure](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Project-Structure)
+    * [Testing strategies](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Testing-strategies)
