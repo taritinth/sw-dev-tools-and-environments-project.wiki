@@ -75,8 +75,8 @@
 <tr>
 <td>3</td>
 <td>taritinth</td>
-<td> 39%</td>
 <td> 15%</td>
+<td> 39%</td>
 </tr>
 <tr>
 <td>4</td>
