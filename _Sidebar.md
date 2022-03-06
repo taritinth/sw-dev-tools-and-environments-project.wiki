@@ -13,3 +13,4 @@
   * [Task 5: Project Structure, Testing Strategies](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Task-5-Project-Structure,-Testing-Strategies)
     * [Project Structure](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Project-Structure)
     * [Testing strategies](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Testing-strategies)
+    * [Testing our project](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Testing-our-project)
