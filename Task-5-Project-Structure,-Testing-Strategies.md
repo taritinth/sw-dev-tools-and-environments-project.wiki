@@ -47,8 +47,8 @@
 <tr>
 <td>6</td>
 <td>thescenez</td>
-<td> (0%)</td>
-<td> (0%)</td>
+<td> 15%</td>
+<td> 5%</td>
 </tr>
 </table>
 
