@@ -95,4 +95,24 @@ Software Tool ที่นำมาใช้สำหรับสร้าง Pi
 * ทดสอบ Code ในรูปแบบ component  test โดยใช้คำสั่ง `npm run test:api`
 ```
         stage('Run component test') {
+            steps {
+                sh 'cd backend && npm run test:api'
+            }
+        }
+```
+### Code Coverage Report
+* เป็นการ show code coverage โดยใช้ plugin OpenClover แสดงเป็น Graph report
+```
+        stage("Code coverage report") {
+            steps {
+                clover(cloverReportDir: 'backend/coverage', cloverReportFileName: 'clover.xml',
+                    healthyTarget: [methodCoverage: 70, conditionalCoverage: 80, statementCoverage: 80],
+                    unhealthyTarget: [methodCoverage: 50, conditionalCoverage: 50, statementCoverage: 50],
+                    failingTarget: [methodCoverage: 0, conditionalCoverage: 0, statementCoverage: 0]
+                )
+            }
+        }
+```
+***
+[**Back to top**](#Design-pipeline)
 
