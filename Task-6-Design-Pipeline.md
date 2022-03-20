@@ -77,4 +77,20 @@
 <tr>
 <td>4</td>
 <td>maurelle</td>
+<td> 15%</td>
+<td> 8%</td>
+</tr>
+<tr>
+<td>5</td>
+<td>angellllegna</td>
+<td> 22%</td>
+<td> 22%</td>
+</tr>
+<tr>
+<td>6</td>
+<td>thescenez</td>
+<td>15%</td>
+<td>5%</td>
+</tr>
+</table>
 
