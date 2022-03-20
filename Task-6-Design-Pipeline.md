@@ -45,4 +45,20 @@
 <td>thescenez</td>
 <td>17%</td>
 <td>17%</td>
+</tr>
+</table>
+
+### สรุป Line change และ จำนวน commit ของ Code
+<table>
+<tr>
+<th>No.</th>
+<th>Name</th>
+<th>Line Change (%)</th>
+<th>No. of Commit (%)</th>
+</tr>
+<tr>
+<td>1</td>
+<td>kulasatee</td>
+<td> 18%</td>
+<td> 14%</td>
 
