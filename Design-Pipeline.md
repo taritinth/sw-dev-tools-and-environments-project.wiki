@@ -17,3 +17,23 @@ Software Tool ที่นำมาใช้สำหรับสร้าง Pi
 ```
         stage('Pull code') {
             steps {
+                git branch: 'main', url: 'https://github.com/taritinth/sw-dev-tools-and-environments-project.git'
+            }
+        }
+```
+### Download Dependency
+* ดาวน์โหลดและติดตั้ง Dependency ของโปรเจคโดยใช้ `npm install`
+```
+        stage('Download dependency') {
+            steps {
+                sh 'cd frontend && npm install'
+            }
+        }
+```
+### Unit Testing
+* ทดสอบ Code ในรูปแบบ unit test โดยใช้คำสั่ง `npm run test:unit`
+```
+        stage('Run unit test') {
+            steps {
+                sh 'cd frontend && npm run test:unit'
+
