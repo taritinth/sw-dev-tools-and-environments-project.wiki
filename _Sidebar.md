@@ -15,3 +15,5 @@
     * [Testing strategies](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Testing-strategies)
     * [Testing our project](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Testing-our-project)
     * [Testing result and Code Coverage](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Testing-result-and-Code-Coverage)
+* [Task 6: Design Pipeline](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Task-6-Design-Pipeline)
+    * [Design Pipeline](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Design-Pipeline)
