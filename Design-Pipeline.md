@@ -55,4 +55,24 @@ Software Tool ที่นำมาใช้สำหรับสร้าง Pi
             steps {
                 clover(cloverReportDir: 'frontend/coverage', cloverReportFileName: 'clover.xml',
                     healthyTarget: [methodCoverage: 70, conditionalCoverage: 80, statementCoverage: 80],
+                    unhealthyTarget: [methodCoverage: 50, conditionalCoverage: 50, statementCoverage: 50],
+                    failingTarget: [methodCoverage: 0, conditionalCoverage: 0, statementCoverage: 0]
+                )
+            }
+        }
+```
+
+
+# Backend Pipeline
+### Pull Code
+* ดึง Code ทั้งหมดจาก Branch `main`
+```
+        stage('Pull code') {
+            steps {
+                git branch: 'main', url: 'https://github.com/taritinth/sw-dev-tools-and-environments-project.git'
+            }
+        }
+```
+### Download Dependency
+* ดาวน์โหลดและติดตั้ง Dependency ของโปรเจคโดยใช้ `npm install`
 
