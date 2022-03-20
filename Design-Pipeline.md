@@ -75,4 +75,24 @@ Software Tool ที่นำมาใช้สำหรับสร้าง Pi
 ```
 ### Download Dependency
 * ดาวน์โหลดและติดตั้ง Dependency ของโปรเจคโดยใช้ `npm install`
+```
+        stage('Download dependency') {
+            steps {
+                sh 'cd backend && npm install'
+            }
+        }
+```
+### Unit Testing
+* ทดสอบ Code ในรูปแบบ unit test โดยใช้คำสั่ง `npm run test:db`
+```
+        stage('Run unit test') {
+            steps {
+                sh 'cd backend && npm run test:db'
+            }
+        }
+```
+### Component Testing
+* ทดสอบ Code ในรูปแบบ component  test โดยใช้คำสั่ง `npm run test:api`
+```
+        stage('Run component test') {
 
