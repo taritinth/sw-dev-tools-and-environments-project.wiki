@@ -36,4 +36,23 @@ Software Tool ที่นำมาใช้สำหรับสร้าง Pi
         stage('Run unit test') {
             steps {
                 sh 'cd frontend && npm run test:unit'
+            }
+        }
+```
+### Component Testing
+* ทดสอบ Code ในรูปแบบ component  test โดยใช้คำสั่ง `npm run test:component`
+```
+        stage('Run component test') {
+            steps {
+                sh 'cd frontend && npm run test:component'
+            }
+        }
+```
+### Code Coverage Report
+* เป็นการ show code coverage โดยใช้ plugin OpenClover แสดงเป็น Graph report
+```
+        stage("Code coverage report") {
+            steps {
+                clover(cloverReportDir: 'frontend/coverage', cloverReportFileName: 'clover.xml',
+                    healthyTarget: [methodCoverage: 70, conditionalCoverage: 80, statementCoverage: 80],
 
