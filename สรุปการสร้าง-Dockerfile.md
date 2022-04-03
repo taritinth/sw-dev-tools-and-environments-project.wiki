@@ -72,4 +72,22 @@ CMD [ "npm", "start" ]
 ```
 FROM node:16.13.2-alpine
 ```
+2. กำหนด Working Directory เพื่อใช้เป็น Default Location ที่จะใช้คำสั่งต่าง ๆ ภายใน Dockerfile
+```
+WORKDIR /app
+```
+
+3. คัดลอกไฟล์ `package.json` และ `package-lock.json` เข้าไปยัง Working Directory ที่กำหนดไว้
+```
+COPY package*.json ./
+```
+
+4. หลังจากคัดลอกไฟล์ `package.json` และ `package-lock.json` เข้าไปยัง Working Directory แล้ว จะทำการรันคำสั่ง npm install --production เพื่อติดตั้ง Dependencies สำหรับ Production เท่านั้น (ไม่ติดตั้ง Dev Dependencies) 
+```
+RUN npm install --production
+```
+
+5. หลังจากทำการติดตั้ง Dependencies ต่าง ๆ เรียบร้อยแล้ว จะทำการคัดลอก Source code ทั้งหมดเข้าไปยัง Container Image
+```
+COPY . .
 
