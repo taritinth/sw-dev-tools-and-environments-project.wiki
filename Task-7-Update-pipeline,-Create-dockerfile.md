@@ -98,3 +98,24 @@
 </tr>
 <tr>
 <td>4</td>
+<td>maurelle</td>
+<td> 10%</td>
+<td> 11%</td>
+</tr>
+<tr>
+<td>5</td>
+<td>angellllegna</td>
+<td> 33%</td>
+<td> 19%</td>
+</tr>
+<tr>
+<td>6</td>
+<td>thescenez</td>
+<td>19%</td>
+<td>14%</td>
+</tr>
+</table>
+
+### Project management tools
+* [**Tasks in Asana**](https://app.asana.com/0/1201703511318745/board)
+
