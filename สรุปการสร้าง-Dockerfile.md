@@ -90,4 +90,20 @@ RUN npm install --production
 5. หลังจากทำการติดตั้ง Dependencies ต่าง ๆ เรียบร้อยแล้ว จะทำการคัดลอก Source code ทั้งหมดเข้าไปยัง Container Image
 ```
 COPY . .
+```
+
+6. กำหนด Environment Variable ชื่อ `NODE_ENV` เพื่อระบุว่าเป็น Production Environment
+```
+ENV NODE_ENV=production
+```
+
+7. ระบุ Port ภายใน Container ว่าจะให้ทำงานที่ Port ใด
+```
+EXPOSE 8080
+```
+
+8. กำหนดคำสั่งสำหรับรัน Container Image 
+```
+CMD [ "npm", "start" ]
+```
 
