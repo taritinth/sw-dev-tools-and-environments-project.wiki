@@ -9,3 +9,5 @@ copy --from=<index stage or stage name> <destination path> <original path>
 > ref : https://dev.to/prontotools/optimize-docker-builds-multi-stage-27e3
 
 ### 2. Exclude with .dockerignore
+ใช้เพื่อลดของที่ต้องส่งไปสร้าง image และลดการ expose ของสำคัญๆใน Docker image ของเรา โดยเฉพาะ .git, logs, dependencies ต่างๆ โดยการ ​​สร้าง `.dockerignore` ใน directory เดียวกันกับ Dockerfile แล้วใส่ path ของไฟล์ที่ไม่ต้องใช้ในการ build เข้าไป
+> ref : https://medium.com/zarewoft/ละไฟล์ที่ไม่จำเป็นก่อน-build-docker-image-ด้วย-dockerignore-a9cffebbb18c
