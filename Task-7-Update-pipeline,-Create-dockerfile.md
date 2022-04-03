@@ -18,3 +18,23 @@
 
 ### Dockerfile
 * [**สรุปการสร้าง Dockerfile**](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87-Dockerfile)
+* [**สรุป Best practices for writing Dockerfiles ของทีม**](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Best-practices-for-writing-Dockerfiles)
+
+### Docker Image
+* [**https://hub.docker.com/r/808218764127/team-8-frontend:1.0**](https://hub.docker.com/r/808218764127/team-8-frontend)
+* [**https://hub.docker.com/r/808218764127/team-8-backend:1.0**](https://hub.docker.com/r/808218764127/team-8-backend)
+
+### สรุป Line change และ จำนวน commit ของ Wiki
+<table>
+<tr>
+<th>No.</th>
+<th>Name</th>
+<th>Line Change (%)</th>
+<th>No. of Commit (%)</th>
+</tr>
+<tr>
+<td>1</td>
+<td>kulasatee</td>
+<td> 17%</td>
+<td> 17%</td>
+</tr>
