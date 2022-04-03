@@ -54,4 +54,22 @@ ENV NODE_ENV=production
 11. กำหนด Environment Variable สำหรับ NUXT_HOST และ NUXT_PORT สำหรับ Nuxt.js
 ```
 ENV NUXT_HOST=0.0.0.0
+ENV NUXT_PORT=5000
+```
+
+12. ระบุ Port ภายใน Container ว่าจะให้ทำงานที่ Port ใด
+```
+EXPOSE 5000
+```
+
+13. กำหนดคำสั่งสำหรับรัน Container Image 
+```
+CMD [ "npm", "start" ]
+```
+
+## Backend
+1. กำหนด Base Image ที่จะใช้ภายใน Container
+```
+FROM node:16.13.2-alpine
+```
 
