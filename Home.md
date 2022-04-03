@@ -10,6 +10,7 @@
 * [[Task 4 First flow (Killer feature)|Task-4-First-flow-(Killer-feature)]]
 * [[Task 5 Project Structure, Testing Strategies|Task-5-Project-Structure,-Testing-Strategies]]
 * [[Task 6 Design Pipeline|Task-6-Design-Pipeline]]
+* [[Task 7 Update pipeline, Create dockerfile|Task-7-Update-pipeline,-Create-dockerfile]]
 ##  **Members**
 
 
