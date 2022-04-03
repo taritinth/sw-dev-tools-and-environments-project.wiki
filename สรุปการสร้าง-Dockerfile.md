@@ -17,3 +17,21 @@ COPY package*.json ./
 ```
 
 4. หลังจากคัดลอกไฟล์ `package.json` และ `package-lock.json` เข้าไปยัง Working Directory แล้ว จะทำการรันคำสั่ง npm install --production เพื่อติดตั้ง Dependencies สำหรับ Production เท่านั้น (ไม่ติดตั้ง Dev Dependencies)
+```
+RUN npm install --production
+```
+
+5. หลังจากทำการติดตั้ง Dependencies ต่าง ๆ เรียบร้อยแล้ว จะทำการคัดลอก Source code ทั้งหมดเข้าไปยัง Container Image 
+```
+COPY . .
+```
+
+6. Build โปรเจคเพื่อนำไฟล์ที่ได้ไป Deploy สำหรับ Production 
+```
+RUN npm run build
+```
+
+7. กำหนด Base Image ที่จะใช้ภายใน Container
+```
+FROM node:16.13.2-alpine
+```
