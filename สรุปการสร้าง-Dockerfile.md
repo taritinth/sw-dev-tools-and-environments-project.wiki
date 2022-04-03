@@ -35,3 +35,23 @@ RUN npm run build
 ```
 FROM node:16.13.2-alpine
 ```
+
+8. กำหนด Working Directory เพื่อใช้เป็น Default Location ที่จะใช้คำสั่งต่าง ๆ ภายใน Dockerfile
+```
+WORKDIR /app
+```
+
+9. ทำการคัดลอก Source code จาก Builder Stage เข้าไปยัง Container Image 
+```
+COPY --from=builder /app  .
+```
+
+10. กำหนด Environment Variable ชื่อ `NODE_ENV` เพื่อระบุว่าเป็น Production Environment
+```
+ENV NODE_ENV=production
+```
+
+11. กำหนด Environment Variable สำหรับ NUXT_HOST และ NUXT_PORT สำหรับ Nuxt.js
+```
+ENV NUXT_HOST=0.0.0.0
+
