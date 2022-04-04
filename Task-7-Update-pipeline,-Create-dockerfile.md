@@ -11,9 +11,9 @@
 <th>Build failure</th>
 </tr>
 <td>2022/4/3</td>
-<td>40</td>
-<td>32</td>
-<td>8</td>
+<td>17</td>
+<td>13</td>
+<td>4</td>
 </table>
 
 ### Dockerfile
