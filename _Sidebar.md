@@ -18,3 +18,4 @@
 * [Task 6: Design Pipeline](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Task-6-Design-Pipeline)
     * [Design Pipeline](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Design-Pipeline)
 * [Task 7: Update pipeline, Create dockerfile](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Task-7-Update-pipeline,-Create-dockerfile)
+* [Task 8: Update pipeline, Versioning services, Build and Deploy](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Task-8-Update-pipeline,-Versioning-services,-Build-and-Deploy)
