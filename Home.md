@@ -11,6 +11,7 @@
 * [[Task 5 Project Structure, Testing Strategies|Task-5-Project-Structure,-Testing-Strategies]]
 * [[Task 6 Design Pipeline|Task-6-Design-Pipeline]]
 * [[Task 7 Update pipeline, Create dockerfile|Task-7-Update-pipeline,-Create-dockerfile]]
+* [[Task 8 Update pipeline, Versioning services, Build and Deploy|Task-8-Update-pipeline,-Versioning-services,-Build-and-Deploy]]
 ##  **Members**
 
 
@@ -33,7 +34,6 @@
 </tr>
 
 </table>
-
 
 
 
