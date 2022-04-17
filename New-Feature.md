@@ -54,3 +54,30 @@ npm test:utils
 ```
 
 ### component test ในฝั่งของ `backend`
+> เป็นการทดสอบการทำงานของ api โดยมีการเชื่อมต่อ mock up database
+
+<div align='center'>
+<img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task9/task 9 component test backend.png' width='50%'></img></div><br>
+<div align='center'>
+<img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task9/task 9 component test backend 2.png' width='50%'></img></div><br>
+
+How to run
+```
+npm run test:api
+```
+
+***
+
+### สรุปตัวเลขการมีส่วนร่วมกับ code ก่อนและหลังการเพิ่ม feature ใหม่
+#### ก่อนการเพิ่ม feature และ การทดสอบ feature ใหม่
+
+<table>
+<tr>
+<th>No.</th>
+<th>Name</th>
+<th>Line Change (%)</th>
+<th>No. of Commit (%)</th>
+</tr>
+<tr>
+<td>1</td>
+<td>kulasatee</td>
