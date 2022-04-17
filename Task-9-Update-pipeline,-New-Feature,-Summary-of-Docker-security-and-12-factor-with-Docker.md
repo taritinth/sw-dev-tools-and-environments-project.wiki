@@ -19,3 +19,24 @@
 <th>Build</th>
 <th>Build success</th>
 <th>Build failure</th>
+</tr>
+<tr>
+<td>2022/04/11</td>
+<td>6</td>
+<td>4</td>
+<td>2</td>
+</tr><tr>
+<td>2022/04/17</td>
+<td>54</td>
+<td>22</td>
+<td>32</td>
+</tr>
+</table>
+
+### สรุป Line change และ จำนวน commit ของ Wiki
+<table>
+<tr>
+<th>No.</th>
+<th>Name</th>
+<th>Line Change (%)</th>
+<th>No. of Commit (%)</th>
