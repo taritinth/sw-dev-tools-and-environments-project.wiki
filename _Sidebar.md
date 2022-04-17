@@ -19,4 +19,4 @@
     * [Design Pipeline](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Design-Pipeline)
 * [Task 7: Update pipeline, Create dockerfile](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Task-7-Update-pipeline,-Create-dockerfile)
 * [Task 8: Update pipeline, Versioning services, Build and Deploy](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Task-8-Update-pipeline,-Versioning-services,-Build-and-Deploy)
-* [Task 9 Update pipeline, New Feature, Summary of Docker security and 12-factor with Docker](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Task-9-Update-pipeline,-New-Feature,-Summary-of-Docker-security-and-12-factor-with-Docker)
+* [Task 9: Update pipeline, New Feature, Summary of Docker security and 12-factor with Docker](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Task-9-Update-pipeline,-New-Feature,-Summary-of-Docker-security-and-12-factor-with-Docker)
