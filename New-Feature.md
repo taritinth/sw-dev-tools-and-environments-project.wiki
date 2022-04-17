@@ -26,3 +26,31 @@
 <tr align='center'>
 <th>Component test
 </th>
+<td>Jest</td>
+<td>Mocha</td>
+</tr>
+</table>
+
+***
+
+### unit test ในฝั่งของ `frontend`
+> เป็นการทดสอบการแสดงผลของ UI component ต่าง ๆ ในหน้า `Applied page`
+
+<div align='center'>
+<img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task9/task 9 unit test frontend.png' width='50%'></img></div><br>
+
+UI Component ที่ Test
+* **Applied page**
+  * render page title
+  * show list hired applications
+  * display application details component
+  * display only pending applications
+  * display only rejected applications
+  * display "No record" for empty applications
+
+How to run
+```
+npm test:utils
+```
+
+### component test ในฝั่งของ `backend`
