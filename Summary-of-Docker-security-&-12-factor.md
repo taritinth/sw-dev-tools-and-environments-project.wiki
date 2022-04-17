@@ -24,3 +24,19 @@ services:
     build: ./frontend
   backend:
     image: 808218764127/team-8-backend
+	build: ./backend
+```
+6. D6 Protect Secrets  
+การจัดการกับ secret ต่าง ๆ เช่น password, token และ private key
+
+7. D7 Resource Protection  
+การจัดการใช้งาน resource ของแต่ละ container ให้อยู่ในขอบเขตที่กำหนด (limit resources) ทั้ง CPU, Memory, Disk และ Network เพื่อไม่ให้ไปกระทบต่อการทำงานของ container อื่น ๆ
+
+8. D8 Container Image Integrity and Origin  
+การจัดการ Image ว่าจะไม่ถูกเปลี่ยนแปลงตั้งแต่ต้นจนถึงการ deploy
+
+9. D9 Follow Immutable Paradigm  
+container ส่วนใหญ่ไม่ต้องการเขียนข้อมูลหรือ mount ไปยัง file system จึงกำหนดให้ container ทำงานแบบ read-only ก็เพียงพอ ช่วยทำให้มีความปลอดภัยมากขึ้น
+
+10. D10 Logging
+
