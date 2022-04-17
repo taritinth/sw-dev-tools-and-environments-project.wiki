@@ -1,0 +1,28 @@
+# Feature: ผู้สมัครงานดูประวัติการสมัครงาน
+### สรุปสิ่งที่เพิ่มเข้ามา
+หลังจากที่ได้พัฒนา killer feature แล้ว เราได้มีการพัฒนา `Feature: ผู้สมัครงานดูประวัติการสมัครงาน` ตามที่ได้ออกแบบไว้ใน [**Flow ผู้สมัครงานดูประวัติการสมัครงาน**](https://github.com/taritinth/sw-dev-tools-and-environments-project/wiki/Feature-ผู้สมัครงานดูประวัติการสมัครงาน)
+> ผู้ใช้งานสามารถกดเข้าหน้า `Applied Page` เพื่อดูประวัติงานทั้งหมดที่ได้สมัครไปได้ ซึ่งในหน้า `Applied page` จะแสดงเป็นรายการ (list) ที่ผู้สมัครงานเคยยื่นในแต่ละบริษัท และแสดงรายละเอียดเบื้องต้นของการสมัครที่ยื่นไป
+
+<div align='center'>
+<img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task9/applied1.png' width='50%'></img></div><br>
+<div align='center'>
+<img src='https://github.com/taritinth/sw-dev-tools-and-environments-project/blob/main/wiki/task9/applied2.png' width='50%'></img></div><br>
+
+### การทดสอบใน level ต่าง ๆ ของ feature ใหม่
+
+### Tools ที่ใช้
+<table>
+<tr align='center'>
+<th>
+</th>
+<th>Frontend</th>
+<th>Backend</th>
+</tr>
+<tr align='center'>
+<th>Unit test</th>
+<td>Jest</td>
+<td>Mocha</td>
+</tr>
+<tr align='center'>
+<th>Component test
+</th>
