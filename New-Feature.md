@@ -81,3 +81,30 @@ npm run test:api
 <tr>
 <td>1</td>
 <td>kulasatee</td>
+<td> 13%</td>
+<td> 10%</td>
+</tr>
+<tr>
+<td>2</td>
+<td>BeanCyw</td>
+<td> 10% (65186) </td>
+<td> 10%</td>
+</tr>
+<tr>
+<td>3</td>
+<td>taritinth</td>
+<td> 15%</td>
+<td> 33%</td>
+</tr>
+<tr>
+<td>4</td>
+<td>maurelle</td>
+<td> 10% (65020)</td>
+<td> 10%</td>
+</tr>
+<tr>
+<td>5</td>
+<td>angellllegna</td>
+<td> 33%</td>
+<td> 24%</td>
+</tr>
