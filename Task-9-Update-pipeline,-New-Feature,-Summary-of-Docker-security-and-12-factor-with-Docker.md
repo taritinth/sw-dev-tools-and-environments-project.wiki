@@ -84,4 +84,26 @@
 <tr>
 <th>No.</th>
 <th>Name</th>
+<th>Line Change (%)</th>
+<th>No. of Commit (%)</th>
+</tr>
+<tr>
+<td>1</td>
+<td>kulasatee</td>
+<td> 13%</td>
+<td> 8%</td>
+</tr>
+<tr>
+<td>2</td>
+<td>BeanCyw</td>
+<td> 10%</td>
+<td> 9%</td>
+</tr>
+<tr>
+<td>3</td>
+<td>taritinth</td>
+<td> 15%</td>
+<td> 38%</td>
+</tr>
+<tr>
 
