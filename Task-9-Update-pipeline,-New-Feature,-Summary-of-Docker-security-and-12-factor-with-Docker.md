@@ -40,3 +40,26 @@
 <th>Name</th>
 <th>Line Change (%)</th>
 <th>No. of Commit (%)</th>
+</tr>
+<tr>
+<td>1</td>
+<td>kulasatee</td>
+<td> 17%</td>
+<td> 17%</td>
+</tr>
+<tr>
+<td>2</td>
+<td>BeanCyw</td>
+<td> 17%</td>
+<td> 17%</td>
+</tr>
+<tr>
+<td>3</td>
+<td>taritinth</td>
+<td> 17%</td>
+<td> 17%</td>
+</tr>
+<tr>
+<td>4</td>
+<td>maurelle</td>
+
