@@ -12,6 +12,7 @@
 * [[Task 6 Design Pipeline|Task-6-Design-Pipeline]]
 * [[Task 7 Update pipeline, Create dockerfile|Task-7-Update-pipeline,-Create-dockerfile]]
 * [[Task 8 Update pipeline, Versioning services, Build and Deploy|Task-8-Update-pipeline,-Versioning-services,-Build-and-Deploy]]
+* [[Task 9 Update pipeline, New Feature, Summary of Docker security and 12-factor with Docker|Task-9-Update-pipeline,-New-Feature,-Summary-of-Docker-security-and-12-factor-with-Docker]]
 ##  **Members**
 
 
