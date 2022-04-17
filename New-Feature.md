@@ -108,3 +108,30 @@ npm run test:api
 <td> 33%</td>
 <td> 24%</td>
 </tr>
+<tr>
+<td>6</td>
+<td>thescenez</td>
+<td>19%</td>
+<td>13%</td>
+</tr>
+</table>
+
+#### หลังการเพิ่ม feature และ การทดสอบ feature ใหม่
+
+<table>
+<tr>
+<th>No.</th>
+<th>Name</th>
+<th>Line Change (%)</th>
+<th>No. of Commit (%)</th>
+</tr>
+<tr>
+<td>1</td>
+<td>kulasatee</td>
+<td> 13%</td>
+<td> 10%</td>
+</tr>
+<tr>
+<td>2</td>
+<td>BeanCyw</td>
+<td> 10% 65186 -> 66272 (+1076)</td>
